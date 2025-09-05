@@ -1,0 +1,12 @@
+@import "tailwindcss";
+*{
+    font-family: "Poppins";
+    
+}
+.bangla-font{
+    font-family: "Hind Siliguri"
+}
+.btnColor{
+    background-color: #3B25C1;
+    color: white;
+}
